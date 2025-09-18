@@ -1,0 +1,149 @@
+/* General Page Styling */
+body {
+  font-family: Arial, sans-serif;   /* font-family */
+  font-size: 16px;                  /* font-size */
+  line-height: 1.6;                 /* line-height */
+  color: #333;                      /* text color */
+  background-color: plum;        /* page background */
+  margin: 0;
+  padding: 20px;
+}
+
+/* Header Section */
+.header {
+  text-align: center;               /* text-align */
+  padding: 20px;
+  background:#a186ad;
+  border-radius: 8px;
+}
+.header h1 {
+  color: #2c3e50;                   /* h1 color */
+  font-style: italic;               /* font-style */
+  font-weight: 700;                 /* font-weight */
+  margin: 0;
+}
+
+/* About Section */
+.about h2 {
+  color: #631685;                /* h2 color (purple) */
+  font-weight: 700;
+  margin-top: 18px;
+  text-align: center;
+}
+.about .subtitle {
+  color: #38125d;                   /* h3 color (purple) */
+  font-style: italic;
+  font-weight: 600;
+  margin: 6px 0;
+  text-align: center
+}
+
+/* Hobbies Section */
+.hobbies h2 {
+  color: #631685;
+;
+}
+.hobbies ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+/* Skills Section */
+.skills h2 {
+  color: #631685;
+}
+.skills table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0 24px;
+  background: #d18cef;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.06);
+}
+.skills th, .skills td {
+  border: 1px solid #000;
+  padding: 10px;
+  text-align: left;
+  font-size: 14px;
+}
+.skills th {
+  background-color: #a186ad;
+}
+
+/* Image Section */
+.image h2 {
+  color: #631685;
+  text-align: center;
+}
+.image img {
+  display: block;
+  margin: 12px auto;
+  border-radius: 8px;
+  border: 3px solid #333;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Video Section */
+.video h2 {
+  color: #631685;
+}
+.video {
+  text-align: center;
+  margin: 16px 0;
+}
+.video video {
+  border: 2px solid #333;
+  border-radius: 5px;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Navigation */
+.navigation nav ul {
+  list-style: none;
+  padding: 0;
+  text-align: center;
+}
+.navigation nav li {
+  display: inline;
+  margin: 0 10px;
+}
+.navigation nav a {
+  text-decoration: none;
+  color: turquoise;
+  font-size: 16px;
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+.navigation nav a:hover {
+  color: #29b957;
+}
+
+/* Contact Section */
+.contact h2 {
+  color: #631685;
+  margin-top: 20px;
+}
+.contact p {
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* ===== Footer Container ===== */
+.footer-container {
+  background-color: #2c3e50;   /* dark background */
+  padding: 20px;
+  margin-top: 30px;
+}
+
+/* ===== Footer Text ===== */
+.footer {
+  color: #fff;                 /* white text */
+  text-align: center;          /* center align */
+  font-size: 14px;             /* smaller text */
+  line-height: 1.5;            /* spacing between lines */
+}
+
+.footer p {
+  margin: 5px 0;
+}
